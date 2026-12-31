@@ -1,5 +1,7 @@
 # Fernrow
 
+> **This is practice code.** It belongs to lab 11 of [Agentic engineering](https://gettarmac.com/agentic-engineering), Tarmac's free course on building software with AI coding tools. The business, the people and the data are made up. You take one change all the way from request to release.
+
 Fernrow runs plot letting for allotment societies in England: who holds which plot, what rent is
 owed, and who is waiting for one. This is its member service, in Node, with nothing to install.
 
