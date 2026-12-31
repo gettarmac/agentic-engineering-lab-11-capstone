@@ -1,0 +1,6 @@
+[
+  { "id": 101, "societyId": 1, "number": "14B", "size": "half", "holderId": 1, "rentPence": 4800, "paidPence": 2400 },
+  { "id": 102, "societyId": 1, "number": "15", "size": "full", "holderId": 2, "rentPence": 9600, "paidPence": 9600 },
+  { "id": 103, "societyId": 1, "number": "22A", "size": "half", "holderId": 1, "rentPence": 4800, "paidPence": 4800 },
+  { "id": 201, "societyId": 2, "number": "3", "size": "full", "holderId": 5, "rentPence": 7200, "paidPence": 0 }
+]

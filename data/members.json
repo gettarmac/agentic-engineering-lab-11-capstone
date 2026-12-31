@@ -1,0 +1,7 @@
+[
+  { "id": 1, "societyId": 1, "name": "Margaret Okafor", "email": "margaret.okafor@example.co.uk", "phone": "07700 900112" },
+  { "id": 2, "societyId": 1, "name": "Dev Sharma", "email": "dev.sharma@example.co.uk", "phone": "07700 900245" },
+  { "id": 3, "societyId": 1, "name": "Ellen Price", "email": "ellen.price@example.co.uk", "phone": "07700 900378" },
+  { "id": 4, "societyId": 1, "name": "Tomasz Nowak", "email": "tomasz.nowak@example.co.uk", "phone": "07700 900491" },
+  { "id": 5, "societyId": 2, "name": "Grace Adebayo", "email": "grace.adebayo@example.co.uk", "phone": "07700 900534" }
+]

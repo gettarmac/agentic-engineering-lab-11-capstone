@@ -1,0 +1,5 @@
+[
+  { "societyId": 1, "name": "Sam Whitfield", "email": "sam.whitfield@example.co.uk", "postcode": "BN3 5QT", "size": "half", "joinedOn": "2026-03-14" },
+  { "societyId": 1, "name": "Aisha Rahman", "email": "aisha.rahman@example.co.uk", "postcode": "BN41 1RA", "size": "full", "joinedOn": "2026-06-02" },
+  { "societyId": 1, "name": "Peter Lund", "email": "peter.lund@example.co.uk", "postcode": "BN3 7GH", "size": "half", "joinedOn": "2026-10-19" }
+]
