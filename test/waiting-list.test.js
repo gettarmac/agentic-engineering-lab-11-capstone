@@ -20,3 +20,13 @@ test("gives 404 for a society that does not exist", async (t) => {
   scratchData(t);
   assert.equal((await handle({ method: "GET", path: "/societies/nowhere/waiting-list" })).status, 404);
 });
+
+test("serves the stylesheet the page links to", async (t) => {
+  scratchData(t);
+  const page = await handle({ method: "GET", path: "/societies/hove-and-portslade/waiting-list" });
+  const [, address] = /<link rel="stylesheet" href="([^"]+)">/.exec(page.body);
+  const sheet = await handle({ method: "GET", path: address });
+  assert.equal(sheet.status, 200);
+  assert.match(sheet.headers["Content-Type"], /^text\/css/);
+  assert.match(sheet.body, /main \{/);
+});

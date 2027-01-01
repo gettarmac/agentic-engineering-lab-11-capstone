@@ -10,7 +10,10 @@ node --test          # every test
 node server.js       # http://localhost:3000
 ```
 
-Pages that need a signed-in member read the session cookie. Sign-in belongs to another service, so
+The waiting-list page is public. With the server running, open
+http://localhost:3000/societies/hove-and-portslade/waiting-list in a browser.
+
+Addresses that need a signed-in member read the session cookie. Sign-in belongs to another service, so
 on your own machine make a cookie for member 1 and send it with each request:
 
 ```sh
@@ -25,13 +28,17 @@ The data is in `data/`, one JSON file per table. Flags are in `data/flags.json`.
 | Part | Files | Owner | What they ask in every review |
 |---|---|---|---|
 | The member service and its data | `lib/plots.js`, `lib/db.js`, `data/` | Priya Natarajan, backend | What can someone see or change that only the plot's holder should? What happens to the new data when a plot changes hands? |
-| Screens | `lib/html.js`, `lib/waiting-list.js` | Tomás Herrera, frontend | Can someone using a screen reader find each mistake on the form and fix it? Does the page work with JavaScript switched off? |
+| Screens | `lib/html.js`, `lib/waiting-list.js`, `public/` | Tomás Herrera, frontend | Can someone using a screen reader find each mistake on the form and fix it? Does the page work with JavaScript switched off? |
 | Sign-in | `lib/session.js` | the platform team | Do not change. |
 | Rent | `lib/rent.js` | the treasurer's team | Do not change. |
 
 ## This sprint's tickets
 
-Take the one that is outside your specialty. FR-61 is server work. FR-64 is a screen.
+Take either one. Pick the ticket whose code you can't judge by eye, and say why in `capstone/BRIEF.md`.
+If neither is code you can judge, any honest reason will do.
+
+- FR-61 is server work. To try it by hand, you make the session cookie above and call addresses with `curl`.
+- FR-64 is a screen. You can try all of it in a browser, with no cookie.
 
 ### FR-61: plot holders can add co-workers
 

@@ -1,0 +1,93 @@
+/* The look of every Fernrow page. It styles plain HTML elements, so a new page needs no classes. */
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1d2a1f;
+  background: #f6f5ef;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+a {
+  color: #1f5c34;
+}
+
+label {
+  display: block;
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
+
+input {
+  font: inherit;
+}
+
+input:not([type="radio"]) {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid #5c6b5f;
+  border-radius: 4px;
+  background: #fff;
+}
+
+fieldset {
+  margin: 1.5rem 0 0;
+  border: 1px solid #b9c0b4;
+  border-radius: 4px;
+}
+
+legend {
+  font-weight: 600;
+}
+
+fieldset label {
+  display: inline;
+  margin: 0 1.25rem 0 0.375rem;
+  font-weight: 400;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.625rem 1.25rem;
+  border: 0;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #1f5c34;
+}
+
+:focus-visible {
+  outline: 3px solid #b35c00;
+  outline-offset: 2px;
+}
+
+[role="alert"] {
+  padding: 0.25rem 1.25rem 0.75rem;
+  border: 3px solid #a3200d;
+  border-radius: 4px;
+  background: #fff;
+}
+
+[role="alert"] a {
+  color: #a3200d;
+}
+
+input[aria-invalid="true"]:not([type="radio"]) {
+  border: 2px solid #a3200d;
+}

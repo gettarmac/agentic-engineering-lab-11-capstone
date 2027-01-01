@@ -1,13 +1,18 @@
 # Capstone brief
 
-My specialty:         <frontend, backend, mobile, data, infrastructure or QA>
 Ticket:               <FR-61 or FR-64>
-The change is in:     <a stack that is outside my specialty>
+Why this ticket:      <why its code is hard for you to judge by eye, in five words or more>
+The change is in:     <the member service, or the screens>
 Outcome:              <one sentence>
 Size:                 <one to three pull requests>
-The stack's risk:     <data, permissions, money, accessibility or a deploy>
-Owner who reviews:    <name>
+What could go wrong:  <the harm that matters most, and to whom>
+Owner who reviews:    <the owner's name from the README>
 Undo:                 <the flag or revert, and what it will not undo>
+
+Starts from:          <where a person starts, and what they see when it worked>
+When it fails:        <what shows when it fails, and when there is nothing to show>
+Who is refused:       <everyone who must not get it, and everything the app must turn down>
+Worked by hand:       <one case and its right answer, worked out from the ticket>
 
 Scope:                <files and behaviour the agent may change>
 Do not touch:         <files and decisions the agent must leave alone>
@@ -19,4 +24,4 @@ Tests that must pass: <the acceptance check, written first and seen to fail>
 
 ## Steps
 
-<One line per pull request, in order.>
+1. <One line per pull request, in order.>
